@@ -24,10 +24,10 @@ Here are some ideas to get you started:
 - 🚀 Targeting **AI/ML Engineering** roles
 
 ### Featured Projects
-- **Speech-to-Speech (S2S) Pipeline** — End-to-end conversational audio pipeline processing spoken input into synthesized speech.
-- **Multilingual Acoustic Modeling (BEST-RQ)** — CNN + Transformer pipeline with mel-frequency spectrogram generation/analysis based on *Extending Multilingual Speech Synthesis to 100+ Languages Without Transcribed Data*.
-- **Real-Time Messaging & Calling App** — Full-stack chat and audio/video calling platform (Node.js + Python) integrated with an automated text-analysis pipeline.
-- **Multi-Pool Entity Resolution & Ranking** — Benchmarked BM25, fuzzy matching, and an XGBoost Ranker across India, US, and France datasets (`0.7785` overall validation Jaccard / `0.8206` US pool).
+<!-- - **Speech-to-Speech (S2S) Pipeline** — End-to-end conversational audio pipeline processing spoken input into synthesized speech. -->
+<!-- - **Multilingual Acoustic Modeling (BEST-RQ)** — CNN + Transformer pipeline with mel-frequency spectrogram generation/analysis based on *Extending Multilingual Speech Synthesis to 100+ Languages Without Transcribed Data*. -->
+- **Real-Time Messaging & Calling App ( upcoming )** — Full-stack chat and audio/video calling platform (Node.js + Python) integrated with an automated text-analysis pipeline.
+<!-- - **Multi-Pool Entity Resolution & Ranking** — Benchmarked BM25, fuzzy matching, and an XGBoost Ranker across India, US, and France datasets (`0.7785` overall validation Jaccard / `0.8206` US pool). -->
 
 ### Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
