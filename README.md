@@ -42,7 +42,7 @@ Here are some ideas to get you started:
 
 ### GitHub Stats
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=shubham1902&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubham1902&layout=compact&theme=tokyonight" />
 </div>
 
